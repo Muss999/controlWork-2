@@ -1,0 +1,150 @@
+@media screen and (max-width: 1060px) {
+    .card {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card-img {
+        width: 90%;
+    }
+    .card-info {
+        width: 90%;
+    }
+    .card-btns {
+        justify-content: start;
+    }
+    .features {
+        margin-bottom: 12px;
+    }
+    .description-info {
+        width: 100%;
+        padding: 40px 0;
+    }
+    .advantages-block {
+        display: none;
+    }
+    .features-columns {
+        flex-direction: column;
+        align-items: center;
+        gap: 37px;
+        margin-bottom: 46px;
+    }
+    .features-info {
+        width: 100%;
+        order: 1;
+    }
+    .footer-column {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 730px) {
+    .logo-block {
+        width: 138px;
+    }
+    .logo-block > span {
+        display: none;
+    }
+    .logo-text {
+        display: none;
+    }
+    .logo {
+        margin: 0;
+    }
+    .logo > img {
+        width: 138px;
+        height: 38px;
+    }
+    .header-top-text {
+        display: none;
+    }
+    .header-phone-call > a {
+        width: 42px;
+        min-height: 42px;
+    }
+    .nav {
+        width: 70%;
+        order: 2;
+        justify-content: start;
+        flex-wrap: wrap;
+    }
+    .card-img {
+        width: 100%;
+    }
+    .card-info {
+        width: 100%;
+        padding-top: 20px;
+    }
+    .card-btns {
+        margin-bottom: 32px;
+    }
+    .features {
+        display: none;
+    }
+    .footer-columns {
+        gap: 60px;
+    }
+    .footer-column {
+        width: 90%;
+    }
+}
+@media screen and (max-width: 550px) {
+    .card-block {
+        margin-bottom: 55px;
+    }
+    .card-price-p {
+        font-size: 24px;
+    }
+    .card-cart-btn {
+        padding: 20px 50px;
+    }
+    .card-get-kp-btn {
+        padding: 18px 91px 18px 91px;
+    }
+}
+@media screen and (max-width: 400px) {
+    .breadcrumbs {
+        display: none;
+    }
+    .description-info {
+        width: 100%;
+        padding: 32px 0;
+    }
+    .decription-p {
+        margin: 0 0 16px;
+    }
+    .features-info-list-item > span {
+        display: none;
+    }
+    .footer-column {
+        width: 100%;
+    }
+    footer {
+        padding: 38px 0;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 1024px) {
+    .nav-li > a:hover,
+    .breadcrumb > a:hover {
+        text-decoration: underline;
+    }
+    .btn-hover:hover {
+        background: #fe970b;
+    }
+    .get-kp-btn:hover {
+        background: url(../images/ic-card-download.png) left 40px center
+                no-repeat,
+            #fe970b;
+        border: 2px solid #fe970b;
+    }
+    .features-get-kp-btn:hover {
+        background: url(../images/ic-card-download.png) left 10px center
+                no-repeat,
+            #fe970b;
+        background-size: 18px 18px;
+        border: none;
+    }
+    .footer-column-link > a:hover {
+        text-decoration: underline;
+    }
+}
